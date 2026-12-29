@@ -1,0 +1,182 @@
+[
+  {
+    "at": "2026-12-29T14:30:44.131Z",
+    "event": "search/filter",
+    "query": ""
+  },
+  {
+    "at": "2026-12-29T14:30:56.110Z",
+    "event": "search/filter",
+    "query": "c"
+  },
+  {
+    "at": "2026-12-29T14:30:56.619Z",
+    "event": "search/filter",
+    "query": "co"
+  },
+  {
+    "at": "2026-12-29T14:30:56.989Z",
+    "event": "search/filter",
+    "query": "com"
+  },
+  {
+    "at": "2026-12-29T14:30:57.368Z",
+    "event": "search/filter",
+    "query": "comp"
+  },
+  {
+    "at": "2026-12-29T14:30:57.818Z",
+    "event": "search/filter",
+    "query": "compu"
+  },
+  {
+    "at": "2026-12-29T14:30:58.229Z",
+    "event": "search/filter",
+    "query": "compur"
+  },
+  {
+    "at": "2026-12-29T14:31:00.054Z",
+    "event": "search/filter",
+    "query": "compu"
+  },
+  {
+    "at": "2026-12-29T14:31:00.886Z",
+    "event": "search/filter",
+    "query": "comput"
+  },
+  {
+    "at": "2026-12-29T14:31:01.214Z",
+    "event": "search/filter",
+    "query": "compute"
+  },
+  {
+    "at": "2026-12-29T14:31:01.428Z",
+    "event": "search/filter",
+    "query": "computer"
+  },
+  {
+    "at": "2026-12-29T14:31:02.281Z",
+    "event": "search/filter",
+    "query": "computer "
+  },
+  {
+    "at": "2026-12-29T14:31:02.695Z",
+    "event": "search/filter",
+    "query": "computer s"
+  },
+  {
+    "at": "2026-12-29T14:31:03.016Z",
+    "event": "search/filter",
+    "query": "computer sc"
+  },
+  {
+    "at": "2026-12-29T14:31:03.703Z",
+    "event": "search/filter",
+    "query": "computer sci"
+  },
+  {
+    "at": "2026-12-29T14:31:04.201Z",
+    "event": "search/filter",
+    "query": "computer scie"
+  },
+  {
+    "at": "2026-12-29T14:31:04.850Z",
+    "event": "search/filter",
+    "query": "computer scien"
+  },
+  {
+    "at": "2026-12-29T14:31:05.230Z",
+    "event": "search/filter",
+    "query": "computer scienc"
+  },
+  {
+    "at": "2026-12-29T14:31:05.610Z",
+    "event": "search/filter",
+    "query": "computer science"
+  },
+  {
+    "at": "2026-12-29T14:31:23.593Z",
+    "event": "search/filter",
+    "query": "computer science"
+  },
+  {
+    "at": "2026-12-29T14:31:26.272Z",
+    "event": "search/filter",
+    "query": "computer science"
+  },
+  {
+    "at": "2026-12-29T14:31:28.330Z",
+    "event": "search/filter",
+    "query": "computer science"
+  },
+  {
+    "at": "2026-12-29T15:39:28.273Z",
+    "event": "search/filter",
+    "query": ""
+  },
+  {
+    "at": "2026-12-29T15:39:45.104Z",
+    "event": "search/filter",
+    "query": "p"
+  },
+  {
+    "at": "2026-12-29T15:39:45.369Z",
+    "event": "search/filter",
+    "query": "pa"
+  },
+  {
+    "at": "2026-12-29T15:39:45.895Z",
+    "event": "search/filter",
+    "query": "par"
+  },
+  {
+    "at": "2026-12-29T15:39:46.571Z",
+    "event": "search/filter",
+    "query": "para"
+  },
+  {
+    "at": "2026-12-29T15:39:47.176Z",
+    "event": "search/filter",
+    "query": "param"
+  },
+  {
+    "at": "2026-12-29T15:39:47.444Z",
+    "event": "search/filter",
+    "query": "params"
+  },
+  {
+    "at": "2026-12-29T15:39:52.182Z",
+    "event": "search/filter",
+    "query": "params"
+  },
+  {
+    "at": "2026-12-29T15:40:06.935Z",
+    "event": "search/filter",
+    "query": "param"
+  },
+  {
+    "at": "2026-12-29T15:40:07.438Z",
+    "event": "search/filter",
+    "query": "para"
+  },
+  {
+    "at": "2026-12-29T15:40:07.495Z",
+    "event": "search/filter",
+    "query": "par"
+  },
+  {
+    "at": "2026-12-29T15:40:07.503Z",
+    "event": "search/filter",
+    "query": "pa"
+  },
+  {
+    "at": "2026-12-29T15:40:07.536Z",
+    "event": "search/filter",
+    "query": "p"
+  },
+  {
+    "at": "2026-12-29T15:40:07.566Z",
+    "event": "search/filter",
+    "query": ""
+  }
+]
